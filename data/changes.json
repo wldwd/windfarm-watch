@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-10T18:29:40+08:00",
+    "source": "Shire of West Arthur: Renewable energy",
+    "source_id": "shire-renewables",
+    "url": "https://www.planning.wa.gov.au/draft-renewable-energy-planning-code",
+    "project": "",
+    "kind": "shire",
+    "flag": true,
+    "text": "Renewable Energy Planning Code - The Code is intended to guide the assessment of development applications for energy infrastructure – including renewable energy facilities, battery energy storage systems and transmission systems. It is currently in draft format.",
+    "published": ""
+  },
+  {
+    "date": "2026-12-10T18:29:40+08:00",
+    "source": "Shire of West Arthur: Windfarms",
+    "source_id": "shire-windfarms",
+    "url": "https://www.planning.wa.gov.au/draft-renewable-energy-planning-code",
+    "project": "",
+    "kind": "shire",
+    "flag": true,
+    "text": "Renewable Energy Planning Code - The Code is intended to guide the assessment of development applications for energy infrastructure – including renewable energy facilities, battery energy storage systems and transmission systems. It is currently in draft format.",
+    "published": ""
+  },
+  {
     "date": "2026-11-21T01:52:47+08:00",
     "source": "News: West Arthur wind farms",
     "source_id": "news-west-arthur",
