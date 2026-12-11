@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-11T10:44:13+08:00",
+    "source": "Shire of West Arthur: Renewable energy",
+    "source_id": "shire-renewables",
+    "url": "https://www.westarthur.wa.gov.au/your-community/environment/renewable-energy-in-the-shire-of-west-arthur.aspx",
+    "project": "",
+    "kind": "window",
+    "flag": true,
+    "text": "The Shire of West Arthur put in a submission to the EPA regarding Clean Energy Link East Stage 1. You can read the submission here.",
+    "published": ""
+  },
+  {
+    "date": "2026-12-11T10:44:13+08:00",
+    "source": "Shire of West Arthur: Windfarms",
+    "source_id": "shire-windfarms",
+    "url": "https://westarthur.wa.gov.au/your-community/environment/windfarms-in-the-shire-of-west-arthur.aspx",
+    "project": "",
+    "kind": "window",
+    "flag": true,
+    "text": "The Shire of West Arthur put in a submission to the EPA regarding Clean Energy Link East Stage 1. You can read the submission here.",
+    "published": ""
+  },
+  {
     "date": "2026-12-10T18:29:40+08:00",
     "source": "Shire of West Arthur: Renewable energy",
     "source_id": "shire-renewables",
